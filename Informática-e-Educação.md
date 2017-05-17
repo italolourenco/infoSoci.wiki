@@ -68,3 +68,4 @@ https://www.institutoclaro.org.br/blog/conheca-plataformas-mooc-novo-conceitode-
 
 ## Mapa
 
+![](https://image.prntscr.com/image/2f3ff63e286d4b309b7ab98d5b5bf0b8.png)
